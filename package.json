@@ -1,5 +1,5 @@
 {
-  "name": "@appneural/plugin-automation",
+  "name": "@appneural/cli-plugin-automation",
   "version": "0.0.2",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -23,7 +23,7 @@
   "keywords": [
     "appneural",
     "plugin",
-    "plugin-automation"
+    "cli-plugin-automation"
   ],
   "author": "APPNEURAL",
   "license": "MIT",

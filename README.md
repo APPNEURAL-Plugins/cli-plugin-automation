@@ -1,4 +1,4 @@
-# @appneural/plugin-automation
+# @appneural/cli-plugin-automation
 
 ## Project Overview
 
@@ -14,7 +14,7 @@ This plugin provides automation tools for the Appneural platform, enabling users
 ## Installation
 
 ```bash
-npm add @appneural/plugin-automation
+npm add @appneural/cli-plugin-automation
 ```
 
 ## Available Commands (using anx tools)
