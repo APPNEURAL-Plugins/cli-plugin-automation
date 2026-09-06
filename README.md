@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This plugin provides automation tools for the Appneural platform, enabling users to automate repetitive tasks, workflows, and integrations using intelligent commands and scripting.
+This plugin provides automation tools for the APPNEURAL platform, enabling users to automate repetitive tasks, workflows, and integrations using intelligent commands and scripting.
 
 ## Benefits
 
